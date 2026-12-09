@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#05080f">
+<title>Règlement — Nico_Elpapa</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--blue:#087cff;--cyan:#00c8ff;--white:#f4f7fb;--muted:#c0cad8}
+*{box-sizing:border-box}
+html{min-height:100%;background:#05080f}
+body{margin:0;min-height:100vh;color:var(--white);font-family:Inter,Arial,sans-serif;background:radial-gradient(ellipse at 12% 18%,rgba(0,93,255,.2),transparent 36%),radial-gradient(ellipse at 90% 82%,rgba(0,173,255,.12),transparent 34%),linear-gradient(135deg,#05080f 0%,#0a1422 52%,#03060b 100%);background-attachment:fixed}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.22;background-image:repeating-linear-gradient(128deg,transparent 0 42px,rgba(255,255,255,.025) 43px,transparent 45px)}
+.site{position:relative;width:min(1100px,calc(100% - 36px));margin:auto;padding:28px 0 48px}
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:18px;margin-bottom:28px}
+.brand{font-family:Anton,Impact,sans-serif;letter-spacing:1.5px;font-size:clamp(20px,3vw,28px);text-transform:uppercase}
+.brand span{color:var(--cyan)}
+nav{display:flex;gap:10px;flex-wrap:wrap}
+nav a{color:#eaf5ff;text-decoration:none;border:1px solid rgba(0,151,255,.55);background:rgba(4,18,34,.72);padding:10px 15px;border-radius:8px;font-size:13px;font-weight:700;letter-spacing:.5px;transition:.2s}
+nav a:hover{border-color:var(--cyan);box-shadow:0 0 16px rgba(0,145,255,.3)}
+.hero{border:1px solid rgba(0,143,255,.58);border-radius:18px;background:linear-gradient(145deg,rgba(7,19,34,.94),rgba(4,9,17,.91));box-shadow:0 0 34px rgba(0,107,255,.17),inset 0 0 24px rgba(0,119,255,.05);overflow:hidden}
+.hero-head{padding:clamp(26px,5vw,50px);border-bottom:1px solid rgba(0,151,255,.25);background:linear-gradient(100deg,rgba(0,96,255,.13),transparent 72%)}
+.kicker{margin:0 0 12px;color:var(--cyan);font-size:12px;font-weight:700;letter-spacing:3px;text-transform:uppercase}
+h1{font-family:Anton,Impact,sans-serif;font-size:clamp(42px,8vw,72px);line-height:1;margin:0;text-transform:uppercase;letter-spacing:1px;text-shadow:0 0 22px rgba(0,132,255,.28)}
+h1 span{color:var(--cyan)}
+.intro{max-width:760px;margin:17px 0 0;color:var(--muted);font-size:16px;line-height:1.8}
+.rules{padding:clamp(20px,4vw,42px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}
+.rule{position:relative;padding:22px 22px 20px 25px;border:1px solid rgba(0,137,255,.32);border-radius:12px;background:linear-gradient(145deg,rgba(9,27,47,.82),rgba(4,10,18,.9));}
+.rule:before{content:"";position:absolute;left:0;top:17px;bottom:17px;width:3px;border-radius:4px;background:var(--cyan);box-shadow:0 0 12px rgba(0,200,255,.35)}
+.rule h2{margin:0 0 11px;font-family:Anton,Impact,sans-serif;font-size:23px;letter-spacing:.7px;color:#fff}
+.rule p{margin:0;color:#d4deea;font-size:14px;line-height:1.8}
+.rule p+p{margin-top:8px}
+.final{margin:0 clamp(20px,4vw,42px) clamp(22px,4vw,42px);padding:clamp(24px,4vw,38px);text-align:center;border:1px solid rgba(0,200,255,.45);border-radius:14px;background:linear-gradient(120deg,rgba(0,105,255,.15),rgba(5,13,24,.92));box-shadow:inset 0 0 24px rgba(0,130,255,.06)}
+.final .small{margin:0 0 10px;color:var(--muted);font-size:12px;font-weight:800;letter-spacing:2px;text-transform:uppercase}
+.final h2{margin:0;font-family:Anton,Impact,sans-serif;font-size:clamp(27px,5vw,43px);letter-spacing:1px;color:var(--cyan)}
+.final p{margin:16px 0 0;color:#fff;font-size:16px;line-height:1.7;font-weight:600}
+footer{text-align:center;padding:24px 8px 0;color:#8291a5;font-size:12px}
+@media(max-width:700px){.site{width:min(100% - 22px,1100px);padding-top:16px}.topbar{align-items:flex-start;flex-direction:column}.topbar nav{width:100%}nav a{flex:1;text-align:center}.rules{grid-template-columns:1fr;gap:12px}.rule{padding:19px 18px 18px 22px}.hero{border-radius:13px}}
+@media(prefers-reduced-motion:reduce){nav a{transition:none}}
+</style>
+</head>
+<body>
+<div class="site">
+<header class="topbar">
+  <div class="brand">NICO_<span>ELPAPA</span></div>
+  <nav aria-label="Navigation principale">
+    <a href="index.html">PLANNING</a>
+    <a href="qui-suis-je.html">QUI SUIS-JE ?</a>
+    <a href="reseaux.html">RÉSEAUX</a>
+  </nav>
+</header>
+<main class="hero">
+  <section class="hero-head">
+    <p class="kicker">Le Grand Clan · Les règles du jeu</p>
+    <h1>LES RÈGLES <span>DU GRAND CLAN</span></h1>
+    <p class="intro">Bienvenue dans le Grand Clan ! Ici, on vient pour jouer, discuter, rigoler et surtout passer un bon moment tous ensemble. Que tu sois un habitué ou un nouveau venu, chacun doit pouvoir profiter du live dans une bonne ambiance. Pour que tout le monde s'y retrouve, quelques règles sont à respecter.</p>
+  </section>
+  <section class="rules" aria-label="Règlement de la chaîne Twitch">
+    <article class="rule">
+      <h2>01 · LE RESPECT AVANT TOUT</h2>
+      <p>Aucune insulte, discrimination, harcèlement ou comportement déplacé ne sera toléré.</p>
+      <p>On peut se taquiner et plaisanter, mais toujours dans le respect de chacun. L'humour, oui ; le manque de respect, non.</p>
+    </article>
+    <article class="rule">
+      <h2>02 · PAS DE PUBLICITÉ SAUVAGE</h2>
+      <p>Les chaînes Twitch, réseaux sociaux et liens ne sont pas là pour faire leur publicité librement.</p>
+      <p>Toute promotion doit avoir été autorisée au préalable. On partage avec plaisir, mais pas sans demander.</p>
+    </article>
+    <article class="rule">
+      <h2>03 · LES SHOUT-OUTS</h2>
+      <p>Les shout-outs sont réservés à Nico ou aux modérateurs.</p>
+      <p>Pas besoin de réclamer : on sait mettre les copains à l'honneur au bon moment !</p>
+    </article>
+    <article class="rule">
+      <h2>04 · PAS DE DRAMA</h2>
+      <p>Les conflits personnels restent en dehors du live. Ici, on est là pour passer un bon moment, pas pour régler ses comptes.</p>
+      <p>Selon la situation, un timeout ou un ban pourra être appliqué.</p>
+    </article>
+    <article class="rule">
+      <h2>05 · LES CHOIX DU PAPA RESTENT AU PAPA</h2>
+      <p>Les jeux, les invités et le contenu du live sont mes choix.</p>
+      <p>Vous pouvez donner votre avis, bien sûr, mais la décision finale m'appartient. C'est quand même moi qui tiens la manette !</p>
+    </article>
+    <article class="rule">
+      <h2>06 · SPOIL ET BACKSEAT : INTERDITS</h2>
+      <p>Pas de spoil et pas de backseat sans que je vous le demande. Laissez-moi découvrir, chercher et parfois me planter tranquillement !</p>
+      <p>En revanche, les petits conseils sont les bienvenus. Il y a une différence entre donner un coup de main et jouer à ma place.</p>
+    </article>
+    <article class="rule">
+      <h2>07 · LA MODÉRATION</h2>
+      <p>Les décisions des modérateurs doivent être respectées.</p>
+      <p>Ils sont là pour veiller à la bonne ambiance et au bon déroulement du live. Inutile de contester une décision en plein direct.</p>
+    </article>
+  </section>
+  <section class="final">
+    <p class="small">Une règle résume finalement tout</p>
+    <h2>RESPECT · BONNE HUMEUR · AMUSEMENT</h2>
+    <p>Tu es là pour passer un bon moment ?<br>Alors tu es exactement au bon endroit.<br>Bienvenue dans le Grand Clan !</p>
+  </section>
+</main>
+<footer>© Nico_Elpapa · Le Grand Clan</footer>
+</div>
+</body>
+</html>
