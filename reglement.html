@@ -40,6 +40,9 @@ h1 span{color:var(--cyan)}
 footer{text-align:center;padding:24px 8px 0;color:#8291a5;font-size:12px}
 @media(max-width:700px){.site{width:min(100% - 22px,1100px);padding-top:16px}.topbar{align-items:flex-start;flex-direction:column}.topbar nav{width:100%}nav a{flex:1;text-align:center}.rules{grid-template-columns:1fr;gap:12px}.rule{padding:19px 18px 18px 22px}.hero{border-radius:13px}}
 @media(prefers-reduced-motion:reduce){nav a{transition:none}}
+
+.back-home{display:inline-flex;align-items:center;gap:9px;margin:0 0 22px;padding:12px 19px;border:1px solid #168dff;border-radius:9px;background:linear-gradient(120deg,#0b3154,#071421);color:#fff;text-decoration:none;font-size:13px;font-weight:800;letter-spacing:1px;box-shadow:0 0 18px rgba(0,145,255,.18);transition:.2s}
+.back-home:hover{border-color:#00c8ff;box-shadow:0 0 22px rgba(0,145,255,.35);transform:translateY(-1px)}
 </style>
 </head>
 <body>
@@ -55,6 +58,7 @@ footer{text-align:center;padding:24px 8px 0;color:#8291a5;font-size:12px}
     <a href="commandes.html">COMMANDES</a>
   </nav>
 </header>
+<a class="back-home" href="index.html">← RETOUR AUX RUBRIQUES</a>
 <main class="hero">
   <section class="hero-head">
     <p class="kicker">Le Grand Clan · Les règles du jeu</p>
