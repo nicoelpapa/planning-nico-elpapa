@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#05080f">
+<title>Commandes — Nico_Elpapa</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--cyan:#00c8ff;--white:#f4f7fb;--muted:#c0cad8}
+*{box-sizing:border-box}
+html{min-height:100%;background:#05080f}
+body{margin:0;min-height:100vh;color:var(--white);font-family:Inter,Arial,sans-serif;background:radial-gradient(ellipse at 12% 18%,rgba(0,93,255,.2),transparent 36%),radial-gradient(ellipse at 90% 82%,rgba(0,173,255,.12),transparent 34%),linear-gradient(135deg,#05080f 0%,#0a1422 52%,#03060b 100%);background-attachment:fixed}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.22;background-image:repeating-linear-gradient(128deg,transparent 0 42px,rgba(255,255,255,.025) 43px,transparent 45px)}
+.site{position:relative;width:min(1100px,calc(100% - 36px));margin:auto;padding:28px 0 48px}
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:18px;margin-bottom:28px}
+.brand{font-family:Anton,Impact,sans-serif;letter-spacing:1.5px;font-size:clamp(20px,3vw,28px);text-transform:uppercase}
+.brand span{color:var(--cyan)}
+nav{display:flex;gap:10px;flex-wrap:wrap}
+nav a{color:#eaf5ff;text-decoration:none;border:1px solid rgba(0,151,255,.55);background:rgba(4,18,34,.72);padding:10px 15px;border-radius:8px;font-size:13px;font-weight:700;letter-spacing:.5px;transition:.2s}
+nav a:hover{border-color:var(--cyan);box-shadow:0 0 16px rgba(0,145,255,.3)}
+.hero{border:1px solid rgba(0,143,255,.58);border-radius:18px;background:linear-gradient(145deg,rgba(7,19,34,.94),rgba(4,9,17,.91));box-shadow:0 0 34px rgba(0,107,255,.17),inset 0 0 24px rgba(0,119,255,.05);overflow:hidden}
+.hero-head{padding:clamp(26px,5vw,50px);border-bottom:1px solid rgba(0,151,255,.25);background:linear-gradient(100deg,rgba(0,96,255,.13),transparent 72%)}
+.kicker{margin:0 0 12px;color:var(--cyan);font-size:12px;font-weight:700;letter-spacing:3px;text-transform:uppercase}
+h1{font-family:Anton,Impact,sans-serif;font-size:clamp(42px,8vw,72px);line-height:1;margin:0;text-transform:uppercase;letter-spacing:1px;text-shadow:0 0 22px rgba(0,132,255,.28)}
+h1 span{color:var(--cyan)}
+.intro{max-width:760px;margin:17px 0 0;color:var(--muted);font-size:16px;line-height:1.8}
+.groups{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;padding:clamp(20px,4vw,42px)}
+.group{padding:24px;border:1px solid rgba(0,137,255,.34);border-radius:13px;background:linear-gradient(145deg,rgba(9,27,47,.82),rgba(4,10,18,.92))}
+.group h2{margin:0 0 18px;font-family:Anton,Impact,sans-serif;font-size:26px;letter-spacing:.8px;color:#fff}
+.group h2 span{color:var(--cyan)}
+.commands{display:flex;flex-wrap:wrap;gap:10px}
+.command{display:inline-flex;align-items:center;min-height:39px;padding:9px 13px;border:1px solid rgba(0,174,255,.48);border-radius:8px;background:rgba(0,110,255,.12);color:#eaf7ff;font-family:Inter,Arial,sans-serif;font-size:14px;font-weight:800;letter-spacing:.2px}
+.note{margin:0 clamp(20px,4vw,42px) clamp(22px,4vw,42px);padding:20px 24px;border:1px solid rgba(0,200,255,.38);border-radius:12px;background:rgba(0,105,255,.09);text-align:center;color:#dce5ef;font-size:14px;line-height:1.75}
+.note strong{color:var(--cyan)}
+footer{text-align:center;padding:24px 8px 0;color:#8291a5;font-size:12px}
+@media(max-width:700px){.site{width:min(100% - 22px,1100px);padding-top:16px}.topbar{align-items:flex-start;flex-direction:column}.topbar nav{width:100%}nav a{flex:1;text-align:center}.groups{grid-template-columns:1fr;gap:12px}.group{padding:20px}.hero{border-radius:13px}}
+@media(prefers-reduced-motion:reduce){nav a{transition:none}}
+</style>
+</head>
+<body>
+<div class="site">
+<header class="topbar">
+  <div class="brand">NICO_<span>ELPAPA</span></div>
+  <nav aria-label="Navigation principale">
+    <a href="index.html">PLANNING</a>
+    <a href="qui-suis-je.html">QUI SUIS-JE ?</a>
+    <a href="reseaux.html">RÉSEAUX</a>
+    <a href="reglement.html">RÈGLEMENT</a>
+    <a href="snipers.html">LES SNIPERS</a>
+  </nav>
+</header>
+<main class="hero">
+  <section class="hero-head">
+    <p class="kicker">Le Grand Clan · Les commandes du chat</p>
+    <h1>LES <span>COMMANDES</span></h1>
+    <p class="intro">Retrouve ici les commandes disponibles sur la chaîne. Choisis celle qu'il te faut et profite du live avec le Grand Clan !</p>
+  </section>
+  <section class="groups" aria-label="Liste des commandes Twitch">
+    <article class="group">
+      <h2><span>01</span> · RÉSEAUX</h2>
+      <div class="commands">
+        <span class="command">!didi</span><span class="command">!res</span><span class="command">!don</span>
+      </div>
+    </article>
+    <article class="group">
+      <h2><span>02</span> · LEVEL UP</h2>
+      <div class="commands">
+        <span class="command">!myuptime</span><span class="command">!rank</span><span class="command">!fc</span><span class="command">!top</span>
+      </div>
+    </article>
+    <article class="group">
+      <h2><span>03</span> · PARTENAIRES</h2>
+      <div class="commands">
+        <span class="command">!giveaway</span>
+      </div>
+    </article>
+    <article class="group">
+      <h2><span>04</span> · COMMANDES</h2>
+      <div class="commands">
+        <span class="command">!commande</span><span class="command">!fouet</span><span class="command">!GG</span><span class="command">!gg</span><span class="command">!tag</span><span class="command">!dodo</span><span class="command">!love</span><span class="command">!lurk</span><span class="command">!micro</span>
+      </div>
+    </article>
+  </section>
+  <aside class="note"><strong>La liste va évoluer !</strong><br>D'autres commandes viendront s'ajouter au fil du temps. Repasse régulièrement pour découvrir les nouveautés du Papa.</aside>
+</main>
+<footer>© Nico_Elpapa · Le Grand Clan</footer>
+</div>
+</body>
+</html>
